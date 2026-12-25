@@ -12,8 +12,8 @@ variables:
   azureWebAppName: 'app-structuredextractor-dev'
 
 stages:
-- stage: CI
-  displayName: Build and Tests
+- stage: Build
+  displayName: Build and test stage
   jobs:
   - job: Build
     steps:
@@ -45,9 +45,12 @@ stages:
     - publish: '$(Build.ArtifactStagingDirectory)/publish'
       artifact: 'api'
 
-- stage: CD
-  displayName: Deploy to Azure
-  dependsOn: CI
+# =========================
+# 2. Deploy Dev
+# =========================
+- stage: Deploy_Dev
+  displayName: Deploy to Dev
+  dependsOn: Build
   condition: and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/main'))
   jobs:
   - deployment: DeployAPI
