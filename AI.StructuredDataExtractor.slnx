@@ -1,4 +1,19 @@
 <Solution>
+  <Folder Name="/docs/" />
+  <Folder Name="/docs/Invoices/">
+    <File Path="../../../Downloads/sample-invoice.pdf" />
+  </Folder>
+  <Folder Name="/docs/screenshots/">
+    <File Path="../../../Pictures/projet AIPdfExtractor/01-swagger-endpoint.png.png" />
+    <File Path="../../../Pictures/projet AIPdfExtractor/02-extraction-success.png.png" />
+    <File Path="../../../Pictures/projet AIPdfExtractor/03-no-invoice-data.png.png" />
+    <File Path="../../../Pictures/projet AIPdfExtractor/04-invalid-file.png.png" />
+    <File Path="../../../Pictures/projet AIPdfExtractor/05-unit-tests.png.png" />
+    <File Path="../../../Pictures/projet AIPdfExtractor/06-azure-pipeline.png.png" />
+    <File Path="../../../Pictures/projet AIPdfExtractor/07-azure-app-service.png.png" />
+    <File Path="../../../Pictures/projet AIPdfExtractor/08-document-intelligence.png.png" />
+    <File Path="../../../Pictures/projet AIPdfExtractor/09-azure-key-vault.png.png" />
+  </Folder>
   <Folder Name="/src/">
     <Project Path="AI.StructuredDataExtractor.Application/AI.StructuredDataExtractor.Application.csproj" />
     <Project Path="AI.StructuredDataExtractor.Infrastructure/AI.StructuredDataExtractor.Infrastructure.csproj" />
