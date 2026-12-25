@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="AI.StructuredDataExtractor.Application/AI.StructuredDataExtractor.Application.csproj" />
+    <Project Path="AI.StructuredDataExtractor.Infrastructure/AI.StructuredDataExtractor.Infrastructure.csproj" />
+    <Project Path="AI.StructuredDataExtractor/AI.StructuredDataExtractor.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="AI.StructuredDataExtractor.Tests/AI.StructuredDataExtractor.Tests.csproj" />
+  </Folder>
+</Solution>

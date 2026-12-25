@@ -1,0 +1,6 @@
+@AI.StructuredDataExtractor_HostAddress = http://localhost:5023
+
+GET {{AI.StructuredDataExtractor_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
